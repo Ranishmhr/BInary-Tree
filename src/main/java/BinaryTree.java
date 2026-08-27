@@ -1,9 +1,10 @@
+import java.nio.charset.StandardCharsets;
 import java.util.Scanner;
 
 public class BinaryTree {
     public static void main(String[] args)
     {
-        Scanner scan = new Scanner(System.in);
+        Scanner scan = new Scanner(System.in, StandardCharsets.UTF_8);
         /* Creating object of BT */
         BT bt = new BT();
         /*  Perform tree operations  */
